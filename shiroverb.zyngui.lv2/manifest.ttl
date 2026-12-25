@@ -1,0 +1,10 @@
+@prefix ui:     <http://lv2plug.in/ns/extensions/ui#> .
+@prefix zyngui: <http://zynthian.org/ns/lv2/zyngui#> .
+
+<https://github.com/ninodewit/SHIRO-Plugins/plugins/shiroverb> ui:ui <http://zynthian.org/plugins/zyngui/user/shiroverb#shiroverb> .
+
+<http://zynthian.org/plugins/zyngui/user/shiroverb#shiroverb>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_shiroverb.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_shiroverb.html> .
